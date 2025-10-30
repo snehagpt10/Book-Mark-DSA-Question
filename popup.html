@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bookmarks</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div id="app-container" class="app-container">
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <span class="filter-label">Filter</span>
+      <div class="site-filters">
+        <button id="leetcode-filter" class="site-btn" title="LeetCode">
+          <img src="icons/leetcode.png" class="site-icon" />
+        </button>
+        <button id="gfg-filter" class="site-btn" title="GeeksforGeeks">
+          <img src="icons/gfg.png" class="site-icon"/>
+        </button>
+      </div>
+      <div class="separator"></div>
+      <div class="diff-filters">
+        <button id="easy-filter" class="diff-btn easy" title="Easy"></button>
+        <button id="medium-filter" class="diff-btn medium" title="Medium"></button>
+        <button id="hard-filter" class="diff-btn hard" title="Hard"></button>
+      </div>
+    </div>
+
+    <div id="question-list" class="question-list"></div>
+  </div>
+
+  <!-- Note Modal -->
+  <div id="note-modal" class="modal-overlay">
+    <div class="modal-box">
+      <h3 id="note-modal-title">Notes for ""</h3>
+      <textarea id="note-modal-content" maxlength="300" placeholder="Type your notes here (max 30 words)"></textarea>
+      <div class="modal-info">
+        <span id="note-error" class="note-error"></span>
+        <span id="note-word-count" class="note-word-count">0/30</span>
+      </div>
+      <div class="modal-actions">
+        <button id="cancel-note" class="modal-btn btn-cancel">Cancel</button>
+        <button id="save-note" class="modal-btn btn-save">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
